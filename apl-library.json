@@ -3,7 +3,7 @@
  "package": "jinjanator",
  "version": "1.0.0",
  "title": "مكتبة jinjanator للغة APL",
- "description": "مكتبة jinjanator للغة APL. كلمات عربية للغة APL تلف حزمة jinjanator.",
+ "description": "قوالب Jinja2 من سطر الأوامر بأسماء عربية: قراءة صيغ INI وJSON.",
  "entry": "jinjanator_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
